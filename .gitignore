@@ -1,0 +1,50 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller / packaging output (build_windows.bat)
+build/
+dist/
+*.spec
+
+# Runtime databases, logs, and local exports
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+CloudFlow_exports/
+
+# Keep empty runtime folders tracked via .gitkeep, ignore their contents
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+exports/*
+!exports/.gitkeep
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Editor / IDE / local tooling
+.vscode/
+.idea/
+.snapshots/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
